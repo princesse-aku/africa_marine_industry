@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "title": "Africa Marine Industry | Agence maritime",
+    "description": "Agence maritime professionnelle : consignation de navires, opérations portuaires, changements d'équipage, soutage, avitaillement et logistique."
+  },
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "services": "Services",
+    "contact": "Contact",
+    "language": "EN",
+    "menu": "Ouvrir le menu"
+  },
+  "home": {
+    "title": "Votre navire, notre priorité.",
+    "subtitle": "Votre réussite, notre engagement.",
+    "intro": "Votre partenaire de confiance pour les services maritimes et les solutions de transport maritime, au service des armateurs, exploitants de navires, affréteurs et compagnies maritimes internationales.",
+    "quote": {
+      "title": "Demande de devis rapide",
+      "subtitle": "Réponse sous 24 h ouvrées.",
+      "service": "Service concerné",
+      "servicePlaceholder": "Sélectionnez un service",
+      "name": "Nom ou société",
+      "email": "E-mail professionnel",
+      "send": "Demander un devis",
+      "sent": "Merci ! Votre demande a bien été préparée. (L'envoi sera activé prochainement.)"
+    },
+    "cta": "Nous contacter",
+    "ctaServices": "Nos services"
+  },
+  "about": {
+    "title": "À propos",
+    "p1": "Africa Marine Industry est une agence maritime professionnelle, déterminée à fournir des services maritimes fiables, efficaces et complets aux armateurs, exploitants de navires, affréteurs et compagnies maritimes internationales.",
+    "p2": "Guidés par notre expertise, notre intégrité et notre excellence opérationnelle, nous aspirons à être votre partenaire maritime de référence, en créant des liens entre entreprises, navires et opportunités au sein de l'industrie maritime mondiale.",
+    "missionTitle": "Notre mission",
+    "mission": "Garantir des opérations fluides, efficaces et rentables, tout en offrant une assistance personnalisée à nos clients à chaque étape de leurs activités maritimes.",
+    "valuesTitle": "Nos valeurs",
+    "values": [
+      { "title": "Professionnalisme", "text": "Une équipe rigoureuse et réactive, à la hauteur des exigences du secteur." },
+      { "title": "Sécurité", "text": "La sécurité des équipages, des navires et des cargaisons guide chacune de nos actions." },
+      { "title": "Intégrité", "text": "Transparence et honnêteté dans toutes nos relations commerciales." },
+      { "title": "Excellence opérationnelle", "text": "Des processus maîtrisés pour des escales fluides et rentables." }
+    ]
+  },
+  "services": {
+    "title": "Nos services",
+    "intro": "Une vaste gamme de solutions pour accompagner vos navires, de l'arrivée au port jusqu'à l'appareillage.",
+    "items": [
+      { "title": "Consignation de navires", "text": "Représentation de l'armateur ou de l'affréteur auprès des autorités et des acteurs portuaires." },
+      { "title": "Opérations portuaires", "text": "Coordination des escales, formalités, pilotage, remorquage et amarrage." },
+      { "title": "Changements d'équipage", "text": "Organisation des relèves : transferts, visas, hébergement et transport." },
+      { "title": "Assistance aux navires", "text": "Support opérationnel et réponse rapide aux besoins du bord, 24h/24." },
+      { "title": "Coordination du soutage", "text": "Mise en relation et suivi des opérations d'avitaillement en combustible." },
+      { "title": "Avitaillement", "text": "Fourniture de vivres, d'eau, de pièces et de provisions de bord." },
+      { "title": "Manutention de cargaison", "text": "Supervision du chargement, du déchargement et de l'arrimage des marchandises." },
+      { "title": "Soutien logistique", "text": "Solutions de transport et de logistique sur mesure, à terre comme en mer." }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "intro": "Une demande de devis ou une question ? Écrivez-nous, nous vous répondons rapidement.",
+    "formUnavailable": "Le formulaire sera bientôt disponible. En attendant, écrivez-nous par e-mail.",
+    "infoTitle": "Coordonnées",
+    "address": "Adresse à renseigner",
+    "emailValue": "contact@africamarineindustry.com",
+    "phoneValue": "+000 00 00 00 00"
+  },
+  "footer": {
+    "tagline": "Votre navire, notre priorité. Votre réussite, notre engagement.",
+    "rights": "Tous droits réservés."
+  }
+}

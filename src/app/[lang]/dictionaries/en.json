@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "title": "Africa Marine Industry | Shipping agency",
+    "description": "Professional shipping agency: vessel agency, port operations, crew changes, bunkering, ship chandling and logistics."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "contact": "Contact",
+    "language": "FR",
+    "menu": "Open menu"
+  },
+  "home": {
+    "title": "Your vessel, our priority.",
+    "subtitle": "Your success, our commitment.",
+    "intro": "Your trusted partner for maritime services and shipping solutions, serving shipowners, vessel operators, charterers and international shipping companies.",
+    "quote": {
+      "title": "Quick quotation request",
+      "subtitle": "We reply within one business day.",
+      "service": "Service of interest",
+      "servicePlaceholder": "Select a service",
+      "name": "Name or company",
+      "email": "Business email",
+      "send": "Request a quote",
+      "sent": "Thank you! Your request has been prepared. (Sending will be enabled soon.)"
+    },
+    "cta": "Contact us",
+    "ctaServices": "Our services"
+  },
+  "about": {
+    "title": "About us",
+    "p1": "Africa Marine Industry is a professional shipping agency dedicated to providing reliable, efficient and comprehensive maritime services to shipowners, vessel operators, charterers and international shipping companies.",
+    "p2": "Guided by our expertise, integrity and operational excellence, we aim to be your reference maritime partner, connecting businesses, vessels and opportunities across the global maritime industry.",
+    "missionTitle": "Our mission",
+    "mission": "To ensure smooth, efficient and cost-effective operations while offering personalised assistance to our clients at every stage of their maritime activities.",
+    "valuesTitle": "Our values",
+    "values": [
+      { "title": "Professionalism", "text": "A rigorous, responsive team that meets the demands of the industry." },
+      { "title": "Safety", "text": "The safety of crews, vessels and cargo guides everything we do." },
+      { "title": "Integrity", "text": "Transparency and honesty in all our business relationships." },
+      { "title": "Operational excellence", "text": "Well-controlled processes for smooth, cost-effective port calls." }
+    ]
+  },
+  "services": {
+    "title": "Our services",
+    "intro": "A wide range of solutions to support your vessels, from port arrival to departure.",
+    "items": [
+      { "title": "Vessel agency", "text": "Representing the owner or charterer before authorities and port stakeholders." },
+      { "title": "Port operations", "text": "Coordination of port calls, formalities, pilotage, towage and mooring." },
+      { "title": "Crew changes", "text": "Organisation of crew rotations: transfers, visas, accommodation and transport." },
+      { "title": "Vessel assistance", "text": "Operational support and fast response to onboard needs, 24/7." },
+      { "title": "Bunkering coordination", "text": "Sourcing and monitoring of fuel supply operations." },
+      { "title": "Ship chandling", "text": "Supply of provisions, water, spare parts and ship stores." },
+      { "title": "Cargo handling", "text": "Supervision of loading, discharging and securing of cargo." },
+      { "title": "Logistics support", "text": "Tailor-made transport and logistics solutions, ashore and at sea." }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "intro": "Need a quotation or have a question? Write to us and we will reply quickly.",
+    "formUnavailable": "The form will be available soon. In the meantime, please email us.",
+    "infoTitle": "Contact details",
+    "address": "Address to be provided",
+    "emailValue": "contact@africamarineindustry.com",
+    "phoneValue": "+000 00 00 00 00"
+  },
+  "footer": {
+    "tagline": "Your vessel, our priority. Your success, our commitment.",
+    "rights": "All rights reserved."
+  }
+}
