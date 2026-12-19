@@ -5,7 +5,7 @@ export default function ServicesSection({ dict }: { dict: Dictionary }) {
   const s = dict.services;
 
   return (
-    <section id="services" className="scroll-mt-16 bg-sea sm:scroll-mt-24">
+    <section id="services" className="scroll-mt-20 bg-sea sm:scroll-mt-24">
       <div className="mx-auto max-w-6xl px-4 py-20 sm:py-24">
         <Reveal>
           <h2 className="text-3xl font-bold text-navy sm:text-4xl">{s.title}</h2>

@@ -18,7 +18,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
             <video
               className="h-full w-full max-w-none object-cover"
               src="/videos/hero-high.mp4"
-              poster="/images/hero-poster-high.jpg"
+              poster="/images/hero-poster-v2.jpg"
               autoPlay
               muted
               loop

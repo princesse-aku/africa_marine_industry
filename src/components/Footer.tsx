@@ -11,10 +11,10 @@ export default function Footer({
     <footer className="isolate bg-navy text-sm text-white/80">
       <div className="mx-auto flex max-w-6xl flex-col items-center px-4 py-10 text-center">
         <Image
-          src="/images/logo-africa-light.png"
+          src="/images/logo.png"
           alt="Africa Marine Industry"
-          width={708}
-          height={355}
+          width={992}
+          height={489}
           className="h-28 w-auto"
         />
         <p className="mt-4 font-semibold text-gold">{dict.footer.tagline}</p>

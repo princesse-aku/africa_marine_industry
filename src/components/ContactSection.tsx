@@ -6,7 +6,7 @@ export default function ContactSection({ dict }: { dict: Dictionary }) {
   const c = dict.contact;
 
   return (
-    <section id="contact" className="scroll-mt-16 bg-white sm:scroll-mt-24">
+    <section id="contact" className="scroll-mt-20 bg-white sm:scroll-mt-24">
       <div className="mx-auto grid max-w-6xl gap-12 px-4 py-20 sm:py-24 md:grid-cols-3">
         <Reveal className="min-w-0 md:col-span-2">
           <h2 className="text-3xl font-bold text-navy sm:text-4xl">{c.title}</h2>

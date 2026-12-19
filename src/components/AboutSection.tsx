@@ -7,7 +7,7 @@ export default function AboutSection({ dict }: { dict: Dictionary }) {
   return (
     <section
       id="about"
-      className="scroll-mt-16 bg-white sm:scroll-mt-24"
+      className="scroll-mt-20 bg-white sm:scroll-mt-24"
     >
       <div className="mx-auto max-w-6xl px-4 py-20 sm:py-24">
         <Reveal>

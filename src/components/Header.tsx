@@ -49,10 +49,10 @@ export default function Header({
       className={`fixed inset-x-0 top-0 isolate z-50 text-white transition-all duration-300 ${
         solid
           ? `${open ? "bg-navy" : "bg-navy/95 backdrop-blur-md"} shadow-lg shadow-navy/20`
-          : "bg-transparent"
+          : "bg-gradient-to-b from-navy/80 via-navy/40 to-transparent"
       }`}
     >
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-2 px-3 sm:h-24 sm:gap-3 sm:px-4">
+      <div className="mx-auto flex h-20 max-w-6xl items-center justify-between gap-2 px-3 sm:h-24 sm:gap-3 sm:px-4">
         <Link
           href={`/${lang}#home`}
           aria-label="Africa Marine Industry"
@@ -68,12 +68,12 @@ export default function Header({
           className="shrink-0"
         >
           <Image
-            src="/images/logo-africa-light.png"
+            src="/images/logo.png"
             alt="Africa Marine Industry"
-            width={708}
-            height={355}
+            width={992}
+            height={489}
             priority
-            className="h-10 w-auto max-w-none sm:h-[72px]"
+            className="h-9 w-auto max-w-none drop-shadow-[0_2px_8px_rgba(10,31,61,0.6)] sm:h-14"
           />
         </Link>
         <NavMenu
