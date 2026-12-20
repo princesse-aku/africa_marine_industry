@@ -35,6 +35,7 @@
     "missionTitle": "Notre mission",
     "mission": "Garantir des opérations fluides, efficaces et rentables, tout en offrant une assistance personnalisée à nos clients à chaque étape de leurs activités maritimes.",
     "valuesTitle": "Nos valeurs",
+    "imageAlt": "Navires porte-conteneurs à quai dans un grand port, entourés de portiques",
     "values": [
       { "title": "Professionnalisme", "text": "Une équipe rigoureuse et réactive, à la hauteur des exigences du secteur." },
       { "title": "Sécurité", "text": "La sécurité des équipages, des navires et des cargaisons guide chacune de nos actions." },

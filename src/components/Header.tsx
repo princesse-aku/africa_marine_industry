@@ -73,7 +73,7 @@ export default function Header({
             width={992}
             height={489}
             priority
-            className="h-9 w-auto max-w-none drop-shadow-[0_2px_8px_rgba(10,31,61,0.6)] sm:h-14"
+            className="h-9 w-auto max-w-none drop-shadow-[0_2px_8px_rgba(10,31,61,0.6)] sm:h-12"
           />
         </Link>
         <NavMenu

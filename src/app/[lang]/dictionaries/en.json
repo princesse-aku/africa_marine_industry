@@ -35,6 +35,7 @@
     "missionTitle": "Our mission",
     "mission": "To ensure smooth, efficient and cost-effective operations while offering personalised assistance to our clients at every stage of their maritime activities.",
     "valuesTitle": "Our values",
+    "imageAlt": "Container ships docked in a large port, surrounded by gantry cranes",
     "values": [
       { "title": "Professionalism", "text": "A rigorous, responsive team that meets the demands of the industry." },
       { "title": "Safety", "text": "The safety of crews, vessels and cargo guides everything we do." },
